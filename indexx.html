@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EstateEase - Property Finder</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>EstateEase</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#properties">Properties</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h1>Find Your Dream Home</h1>
+        <p>Discover the perfect property for you.</p>
+
+        <form id="searchForm">
+            <input type="text" id="location" placeholder="Enter city">
+
+            <select id="type">
+                <option value="All">All Types</option>
+                <option value="House">House</option>
+                <option value="Apartment">Apartment</option>
+            </select>
+
+            <select id="price">
+                <option value="All">Any Price</option>
+                <option value="5000000">Below 50 Lakh</option>
+                <option value="10000000">Below 1 Crore</option>
+            </select>
+
+            <button type="submit">Search</button>
+        </form>
+    </section>
+
+    <!-- Properties Section -->
+    <section id="properties">
+        <h2>Featured Properties</h2>
+        <p id="count"></p>
+        <div id="propertyList"></div>
+        <p id="noResult">No properties found.</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            EstateEase helps people find their dream homes.
+            We provide simple and useful property information
+            to make your search easier.
+        </p>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why">
+        <h2>Why Choose Us?</h2>
+        <div class="features">
+            <div>Affordable Properties</div>
+            <div>Easy Property Search</div>
+            <div>Trusted Information</div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+
+        <p id="response"></p>
+    </section>
+
+    <!-- Property Details Popup -->
+    <dialog id="details">
+        <h2 id="detailTitle"></h2>
+        <p id="detailInfo"></p>
+        <button id="closeButton">Close</button>
+    </dialog>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 EstateEase | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
